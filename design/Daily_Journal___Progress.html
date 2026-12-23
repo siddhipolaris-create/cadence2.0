@@ -1,0 +1,905 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadence — Daily Journal &amp; Progress</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8708cb0de7a834a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#1A8392',
+        'success': '#1A5F9E',
+        'warning': '#006875',
+        'light-primary': '#00477D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1A5F9E',
+        'light-on-primary-container': '#BDD8FF',
+        'light-secondary': '#006875',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D2F7FF',
+        'light-on-secondary-container': '#00363E',
+        'light-tertiary': '#6B3800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FAFD',
+        'light-on-background': '#171C1F',
+        'light-surface': '#F6FAFD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F4F7',
+        'light-surface-container': '#EAEEF1',
+        'light-surface-container-high': '#E5E9EC',
+        'light-on-surface': '#171C1F',
+        'light-surface-variant': '#DDE3EE',
+        'light-on-surface-variant': '#414750',
+        'light-outline': '#727781',
+        'light-outline-variant': '#C1C7D2',
+        'dark-primary': '#A1C9FF',
+        'dark-on-primary': '#00325A',
+        'dark-primary-container': '#1A5F9E',
+        'dark-on-primary-container': '#BDD8FF',
+        'dark-secondary': '#7BD4E4',
+        'dark-on-secondary': '#00363E',
+        'dark-secondary-container': '#007887',
+        'dark-on-secondary-container': '#D0F7FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#0F1416',
+        'dark-on-background': '#DFE3E6',
+        'dark-surface': '#0F1416',
+        'dark-surface-container-lowest': '#0A0F11',
+        'dark-surface-container-low': '#171C1F',
+        'dark-surface-container': '#1B2023',
+        'dark-surface-container-high': '#262B2D',
+        'dark-on-surface': '#DFE3E6',
+        'dark-surface-variant': '#414750',
+        'dark-on-surface-variant': '#C1C7D2',
+        'dark-outline': '#8B919B',
+        'dark-outline-variant': '#414750',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Zilla Slab"', 'sans-serif'],
+        'headline': ['"Zilla Slab"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-24">
+    <!-- Butterfly Nebula Background -->
+    <div aria-hidden="true" class="fixed inset-0 max-w-[390px] mx-auto pointer-events-none z-0">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQ0VmL3nQBs-5HblwbCgYf8xgylicZ6cqCKmp42w3r4bZ6TxVjeQGO3PNolME6QDtPRfJgJ4Re7j9QDKXT7-us6WCvl8NVkNiK68-NOppFQFRFhJHxq-Z09vp1lmBpac_1qO6SV-k7vk5JuZhY7u7VreAMJV7TnX8HhBk4RGOn22rl1otb0Xe9rH60ti_rqhYxoedxVF2uOmLaWvo2L4aTOyHTZGO2zVuYVgKOVXDCnoOENz2PrNQpMa7X" alt class="w-full h-full object-cover opacity-35" data-stitch-original-src="27adb1241b8b3ff8===../../uploads/image-1a16ab.png">
+      <div class="absolute inset-0 bg-light-surface/65"></div>
+    </div>
+
+    <!-- Top App Header -->
+    <header class="px-page-margin pt-gutter-xl pb-gutter-md flex flex-col gap-gutter-md bg-light-surface/85 sticky top-0 z-20 border-b border-light-outline-variant/60">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col">
+          <button type="button" onclick="openDateTimeModal()" aria-label="Edit journal date and time" class="inline-flex items-center gap-gutter-xs text-left group">
+            <span id="header-datetime-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant group-hover:text-light-primary transition-colors duration-state-change">Tue, Dec 22 · 08:30 PM</span>
+            <span class="material-symbols-outlined text-[14px] text-light-primary" aria-hidden="true">edit_calendar</span>
+          </button>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Daily Journal</h1>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs">
+          <!-- COMPONENT: badge-status -->
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-variant text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[14px] text-light-primary" aria-hidden="true">auto_stories</span>
+            <span id="header-day-badge" data-design-text-token="label-sm" class="font-label text-label-sm">Day 14</span>
+          </span>
+          <a href="../calendar-alarm-settings/CalendarAlarmSettings.html" aria-label="Calendar and alarm settings" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:bg-light-surface-variant transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">tune</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative z-10 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- 1. Three Things I'm Grateful For -->
+      <section aria-labelledby="gratitude-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="gratitude-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Three things I&#39;m grateful for</h2>
+          <span id="gratitude-count" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">3 / 3</span>
+        </div>
+
+        <div data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <label class="flex items-center gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">1.</span>
+            <input id="gratitude-1" type="text" value="Waking up at 6 AM with clear energy" oninput="saveJournalFields()" class="flex-1 bg-transparent border-0 border-b border-light-outline-variant px-0 py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          </label>
+          <label class="flex items-center gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">2.</span>
+            <input id="gratitude-2" type="text" value="Quiet 90-min focus block before meetings" oninput="saveJournalFields()" class="flex-1 bg-transparent border-0 border-b border-light-outline-variant px-0 py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          </label>
+          <label class="flex items-center gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">3.</span>
+            <input id="gratitude-3" type="text" value="Healthy homemade lunch &amp; sunny walk" oninput="saveJournalFields()" class="flex-1 bg-transparent border-0 border-b border-light-outline-variant px-0 py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          </label>
+        </div>
+      </section>
+
+      <!-- 2. Passage About What I Did Today -->
+      <section aria-labelledby="passage-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="passage-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">What I did today</h2>
+          <span id="passage-status" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Saved</span>
+        </div>
+
+        <div data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+          <textarea id="today-passage" rows="5" oninput="markDraft(&#39;passage-status&#39;); saveJournalFields()" class="w-full bg-transparent border-0 p-0 font-body text-body-md text-light-on-surface text-pretty focus:ring-0 resize-none">Completed my morning stretch right when the 06:30 alarm rang, stayed off my phone for the first hour, and finished the main project outline during my deep work block. Feeling noticeably calmer and more consistent than two weeks ago.</textarea>
+        </div>
+      </section>
+
+      <!-- 3. Notes for Tomorrow -->
+      <section aria-labelledby="tomorrow-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="tomorrow-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Notes for tomorrow</h2>
+          <span id="tomorrow-date-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Wed, Dec 23</span>
+        </div>
+
+        <div data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+          <textarea id="tomorrow-notes" rows="3" oninput="saveJournalFields()" class="w-full bg-transparent border-0 p-0 font-body text-body-md text-light-on-surface text-pretty focus:ring-0 resize-none">Prep workout clothes tonight before 9:30 PM wind-down. Start P1 deep work at 9:15 AM and pack almonds for afternoon snack.</textarea>
+        </div>
+      </section>
+
+      <!-- 4. Daily Weight & Height -->
+      <section aria-labelledby="body-stats-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="body-stats-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Weight &amp; height</h2>
+          <span id="stats-status" data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">-1.2 kg since Day 1</span>
+        </div>
+
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg grid grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Today&#39;s weight (kg)</span>
+            <input id="daily-weight" type="number" step="0.1" value="68.4" oninput="markDraft(&#39;stats-status&#39;); saveJournalFields()" class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-lg text-light-primary tabular-nums focus:border-light-primary focus:ring-0">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Height (cm)</span>
+            <input id="daily-height" type="number" step="0.5" value="174" oninput="markDraft(&#39;stats-status&#39;); saveJournalFields()" class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-lg text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0">
+          </label>
+        </article>
+      </section>
+
+      <!-- 5. Today's Progress Photos (See Yourself Changing) -->
+      <section aria-labelledby="photos-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="photos-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Progress photos</h2>
+          <button type="button" onclick="openPhotoModal()" class="inline-flex items-center gap-gutter-xs text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_a_photo</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Add photo</span>
+          </button>
+        </div>
+
+        <div id="progress-photos-grid" class="grid grid-cols-2 gap-gutter-sm">
+          <!-- Rendered dynamically -->
+        </div>
+      </section>
+
+      <!-- 6. What I Ate Today (Unlimited Meal Log) -->
+      <section aria-labelledby="meals-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-gutter-sm">
+            <h2 id="meals-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">What I ate today</h2>
+            <span id="meal-count-badge" data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-0.5 rounded bg-light-primary/10 text-light-primary">2 logged</span>
+          </div>
+          <button type="button" onclick="openMealSheet()" class="inline-flex items-center gap-gutter-xs text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Log meal</span>
+          </button>
+        </div>
+
+        <div id="meal-list" class="flex flex-col gap-gutter-sm">
+          <!-- Rendered dynamically with unlimited meals -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Bottom Navigation Bar (5 Primary Sections) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 max-w-[390px] mx-auto z-30 bg-light-surface-container-lowest/95 border-t border-light-outline-variant px-gutter-sm py-gutter-sm grid grid-cols-5 items-center">
+      <a href="../life-dashboard/LifeDashboard.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">dashboard</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Life</span>
+      </a>
+      <a href="../today-routine/TodayRoutine.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">today</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Today</span>
+      </a>
+      <a href="../goals-priorities/GoalsPriorities.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">flag</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Goals</span>
+      </a>
+      <a href="../finance-hub/FinanceHub.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_balance_wallet</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Finance</span>
+      </a>
+      <a href="../daily-journal/DailyJournal.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">edit_note</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Journal</span>
+      </a>
+    </nav>
+
+    <!-- Date & Time Settings Modal Sheet -->
+    <div id="datetime-sheet" class="fixed inset-0 z-40 bg-light-on-surface/40 flex items-end justify-center hidden" role="dialog" aria-modal="true" aria-labelledby="datetime-sheet-title">
+      <div class="w-full max-w-[390px] bg-light-surface-container-lowest border-t border-light-outline-variant rounded-t-lg p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h2 id="datetime-sheet-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Date &amp; time settings</h2>
+          <button type="button" onclick="closeDateTimeModal()" aria-label="Close modal" class="p-gutter-xs text-light-on-surface-variant">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+
+        <form onsubmit="saveDateTimeSettings(event)" class="flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Journal date</span>
+              <input id="setting-journal-date" type="date" required class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Time</span>
+              <input id="setting-journal-time" type="time" required class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Journey day number</span>
+            <input id="setting-day-num" type="number" min="1" step="1" required class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          </label>
+
+          <button type="submit" class="w-full py-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Update date &amp; time</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Add / Edit Progress Photo Modal Sheet -->
+    <div id="photo-sheet" class="fixed inset-0 z-40 bg-light-on-surface/40 flex items-end justify-center hidden" role="dialog" aria-modal="true" aria-labelledby="photo-sheet-title">
+      <div class="w-full max-w-[390px] bg-light-surface-container-lowest border-t border-light-outline-variant rounded-t-lg p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h2 id="photo-sheet-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Add progress photo</h2>
+          <button type="button" onclick="closePhotoModal()" aria-label="Close modal" class="p-gutter-xs text-light-on-surface-variant">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+
+        <form onsubmit="savePhoto(event)" class="flex flex-col gap-gutter-md">
+          <input type="hidden" id="edit-photo-id" value>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Label</span>
+              <input id="photo-label" type="text" required placeholder="e.g. Today" class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Milestone tag</span>
+              <input id="photo-tag" type="text" placeholder="e.g. Day 15" class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Date</span>
+              <input id="photo-date" type="date" required class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Time</span>
+              <input id="photo-time" type="time" required class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Upload photo (optional)</span>
+            <input id="photo-file" type="file" accept="image/*" class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          </label>
+
+          <button type="submit" class="w-full py-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Save photo</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Log / Edit Meal Modal Sheet -->
+    <div id="meal-sheet" class="fixed inset-0 z-40 bg-light-on-surface/40 flex items-end justify-center hidden" role="dialog" aria-modal="true" aria-labelledby="meal-sheet-title">
+      <div class="w-full max-w-[390px] bg-light-surface-container-lowest border-t border-light-outline-variant rounded-t-lg p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h2 id="meal-sheet-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Log what you ate</h2>
+          <button type="button" onclick="closeMealSheet()" aria-label="Close modal" class="p-gutter-xs text-light-on-surface-variant">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+
+        <form onsubmit="saveMeal(event)" class="flex flex-col gap-gutter-md">
+          <input type="hidden" id="edit-meal-id" value>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Meal category</span>
+            <input id="new-meal-type" type="text" list="meal-type-options" required value="Dinner" placeholder="Breakfast, Lunch, Dinner, Snack, or custom" class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            <datalist id="meal-type-options">
+              <option value="Breakfast"></option>
+              <option value="Lunch"></option>
+              <option value="Dinner"></option>
+              <option value="Snack"></option>
+              <option value="Pre-workout"></option>
+              <option value="Post-workout"></option>
+            </datalist>
+          </label>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Date</span>
+              <input id="new-meal-date" type="date" required class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Time</span>
+              <input id="new-meal-time" type="time" required value="19:30" class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">What did you eat?</span>
+            <input id="new-meal-name" type="text" required placeholder="e.g. Grilled chicken &amp; roasted veggies" class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Notes (optional)</span>
+            <input id="new-meal-notes" type="text" placeholder="e.g. High protein · Homemade" class="rounded bg-light-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          </label>
+
+          <button type="submit" class="w-full py-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Save meal</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="d98fb728754cc804===../../images/meal_breakfast.jpg|||aed5bc3144483e0b===../../images/meal_lunch.jpg|||41e77bc397bac0fe===../../images/progress_day1.jpg|||bf86b701726eb802===../../images/progress_today.jpg|||bf86b701726eb802===../../images/progress_today.jpg">
+    const JOURNAL_SETTINGS_KEY = 'cadence_journal_settings';
+    const JOURNAL_ENTRIES_KEY = 'cadence_journal_entries';
+    const PROGRESS_PHOTOS_KEY = 'cadence_progress_photos';
+
+    const DEFAULT_SETTINGS = {
+      date: '2026-12-22',
+      time: '20:30',
+      dayNum: 14
+    };
+
+    const DEFAULT_MEALS = [
+      {
+        id: 'meal-1',
+        type: 'Breakfast',
+        date: '2026-12-22',
+        time: '08:00',
+        name: 'Greek yogurt, berries & oats',
+        notes: 'High protein · Black coffee',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrC_LPl5cgcCI-rGJGCFM_qRyZ8FsOrcQXiX8mscuuppZUd9aS229zBeSUqZKvzBLlKw_ISgTgO_RMNMvBGLKK84TL11dwVkqtDXdkuup4avByAYGQRiAaJBVyYAO_7jYf15XCHpJt_vjL4HQWUOlE48Oft7Y21d4Bhvzk7PBY7i3ms5pHUHDrMo3qAHrm85WNYW91f4pMWkojlnnqWorocYRmZ72MkUhoPMcvig3bZP3OShnvw-zfaw5g',
+        alt: 'Greek yogurt bowl with berries and granola'
+      },
+      {
+        id: 'meal-2',
+        type: 'Lunch',
+        date: '2026-12-22',
+        time: '13:15',
+        name: 'Grilled salmon & greens bowl',
+        notes: 'Brown rice, avocado, edamame',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCmHzTe96fPj_s0YBc29GSSkerO2apj0RNd6tImBQADjom4jbdk6vxsxiRtCrh6k4zBRWnZGl0sLENbaPxJLOS2ZUHgC5czjpvDWUxkxh4XP-iI_SiGZCijqqzxq_xZMzHGk-xlidqr_qLYuPRQ3mk1zZrrAnRRfylOaxkWqIAWS6VjhT8R7CF3tKKLGcXwmferHPb_km4NvkcDeqGkH6tcyCpcYa9qNdiKU8Hg1uUgl4YTC4s',
+        alt: 'Grilled salmon brown rice bowl with avocado and greens'
+      }
+    ];
+
+    const DEFAULT_PHOTOS = [
+      {
+        id: 'photo-1',
+        label: 'Day 1',
+        date: '2026-12-08',
+        time: '08:00',
+        tag: 'Start',
+        src: 'https://lh3.googleusercontent.com/aida/ALJJyrBl9nfk_eqYXr8yOewJEbl6bU7EAyLkrKUXwwihxCKQpWQ_-_AMp5Wqucn9q1h0C9S_cneseYYLjNnl5KG124hswjg_l3yGCOP4dvFmExPhPODyYG9pXkb-yQ6dhAKGiAHeFdRuGMVxVQ8aLQ65rg3AE4DvnGcUUWWh3xF7-qCJFZ1u9IemkbDETNJOWwBJZ40hO1PBMaTTFrMEWWrAv6FLDcM4NrmJesWEZlQppit8P9I5CjSy7Q4Y',
+        alt: 'Day 1 morning check-in photo'
+      },
+      {
+        id: 'photo-2',
+        label: 'Today',
+        date: '2026-12-22',
+        time: '08:15',
+        tag: 'Day 14',
+        src: 'https://lh3.googleusercontent.com/aida/ALJJyrD8WgulfahvE1aSKgfx12aEXBtF-nzKp6qvL0sHqRptpQDgtGqGe2EM8CLpH9fLEP5KFR1-WyxSDAeUzWJa9gECmJ660aEkMPbopKmz1g43DElHsrhQYsFdfQZXIVlM8wwGpUuG_0BKbmMM3jZ67jKUxNQZh4WckdS-4VK2P8xXtPnGZKXjpZ11whj9PJI9mCmnVfp8ma-Xq25t4StfkC4Gz_XEimcfpapepY8sOcIRYfZyp5PyJfwbSQ',
+        alt: 'Today Day 14 progress check-in photo'
+      }
+    ];
+
+    function getSettings() {
+      try {
+        const raw = localStorage.getItem(JOURNAL_SETTINGS_KEY);
+        return raw ? { ...DEFAULT_SETTINGS, ...JSON.parse(raw) } : { ...DEFAULT_SETTINGS };
+      } catch {
+        return { ...DEFAULT_SETTINGS };
+      }
+    }
+
+    function saveSettings(settings) {
+      localStorage.setItem(JOURNAL_SETTINGS_KEY, JSON.stringify(settings));
+    }
+
+    function getEntriesMap() {
+      try {
+        const raw = localStorage.getItem(JOURNAL_ENTRIES_KEY);
+        return raw ? JSON.parse(raw) : {};
+      } catch {
+        return {};
+      }
+    }
+
+    function getEntryForDate(dateStr) {
+      const map = getEntriesMap();
+      if (map[dateStr]) return map[dateStr];
+      if (dateStr === DEFAULT_SETTINGS.date) {
+        return {
+          gratitude: [
+            'Waking up at 6 AM with clear energy',
+            'Quiet 90-min focus block before meetings',
+            'Healthy homemade lunch & sunny walk'
+          ],
+          passage: 'Completed my morning stretch right when the 06:30 alarm rang, stayed off my phone for the first hour, and finished the main project outline during my deep work block. Feeling noticeably calmer and more consistent than two weeks ago.',
+          tomorrowNotes: 'Prep workout clothes tonight before 9:30 PM wind-down. Start P1 deep work at 9:15 AM and pack almonds for afternoon snack.',
+          weight: '68.4',
+          height: '174',
+          meals: [...DEFAULT_MEALS]
+        };
+      }
+      return {
+        gratitude: ['', '', ''],
+        passage: '',
+        tomorrowNotes: '',
+        weight: '68.4',
+        height: '174',
+        meals: []
+      };
+    }
+
+    function saveEntryForDate(dateStr, entry) {
+      const map = getEntriesMap();
+      map[dateStr] = entry;
+      localStorage.setItem(JOURNAL_ENTRIES_KEY, JSON.stringify(map));
+    }
+
+    function getPhotos() {
+      try {
+        const raw = localStorage.getItem(PROGRESS_PHOTOS_KEY);
+        return raw ? JSON.parse(raw) : [...DEFAULT_PHOTOS];
+      } catch {
+        return [...DEFAULT_PHOTOS];
+      }
+    }
+
+    function savePhotos(photos) {
+      localStorage.setItem(PROGRESS_PHOTOS_KEY, JSON.stringify(photos));
+    }
+
+    function formatShortDate(dateStr) {
+      if (!dateStr) return '';
+      const parts = dateStr.split('-');
+      if (parts.length !== 3) return dateStr;
+      const d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+      return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+    }
+
+    function formatMonthDay(dateStr) {
+      if (!dateStr) return '';
+      const parts = dateStr.split('-');
+      if (parts.length !== 3) return dateStr;
+      const d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+      return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    }
+
+    function formatTime12(time24) {
+      if (!time24 || !time24.includes(':')) return time24 || '';
+      const [hStr, mStr] = time24.split(':');
+      let h = parseInt(hStr, 10);
+      const ampm = h >= 12 ? 'PM' : 'AM';
+      h = h % 12 || 12;
+      return `${String(h).padStart(2, '0')}:${mStr} ${ampm}`;
+    }
+
+    function getNextDayStr(dateStr) {
+      const parts = dateStr.split('-');
+      if (parts.length !== 3) return dateStr;
+      const d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]) + 1);
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${y}-${m}-${day}`;
+    }
+
+    function markDraft(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.textContent = 'Saving...';
+      clearTimeout(el._timer);
+      el._timer = setTimeout(() => { el.textContent = 'Saved'; }, 800);
+    }
+
+    function renderHeader() {
+      const settings = getSettings();
+      document.getElementById('header-datetime-label').textContent = `${formatShortDate(settings.date)} · ${formatTime12(settings.time)}`;
+      document.getElementById('header-day-badge').textContent = `Day ${settings.dayNum}`;
+      document.getElementById('tomorrow-date-label').textContent = formatShortDate(getNextDayStr(settings.date));
+    }
+
+    function loadJournalFields() {
+      const settings = getSettings();
+      const entry = getEntryForDate(settings.date);
+      document.getElementById('gratitude-1').value = entry.gratitude[0] || '';
+      document.getElementById('gratitude-2').value = entry.gratitude[1] || '';
+      document.getElementById('gratitude-3').value = entry.gratitude[2] || '';
+      document.getElementById('today-passage').value = entry.passage || '';
+      document.getElementById('tomorrow-notes').value = entry.tomorrowNotes || '';
+      document.getElementById('daily-weight').value = entry.weight || '';
+      document.getElementById('daily-height').value = entry.height || '';
+      updateGratitudeCount();
+    }
+
+    function updateGratitudeCount() {
+      const count = [
+        document.getElementById('gratitude-1').value.trim(),
+        document.getElementById('gratitude-2').value.trim(),
+        document.getElementById('gratitude-3').value.trim()
+      ].filter(Boolean).length;
+      document.getElementById('gratitude-count').textContent = `${count} / 3`;
+    }
+
+    function saveJournalFields() {
+      const settings = getSettings();
+      const entry = getEntryForDate(settings.date);
+      entry.gratitude = [
+        document.getElementById('gratitude-1').value,
+        document.getElementById('gratitude-2').value,
+        document.getElementById('gratitude-3').value
+      ];
+      entry.passage = document.getElementById('today-passage').value;
+      entry.tomorrowNotes = document.getElementById('tomorrow-notes').value;
+      entry.weight = document.getElementById('daily-weight').value;
+      entry.height = document.getElementById('daily-height').value;
+      saveEntryForDate(settings.date, entry);
+      updateGratitudeCount();
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    function renderPhotos() {
+      const photos = getPhotos();
+      const grid = document.getElementById('progress-photos-grid');
+      if (!photos.length) {
+        grid.innerHTML = `
+          <div class="col-span-2 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg text-center">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">No progress photos yet. Tap Add photo to log one.</p>
+          </div>`;
+        return;
+      }
+      grid.innerHTML = photos.map(p => `
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-sm flex flex-col gap-gutter-sm">
+          ${p.src ? `<img src="${escapeHtml(p.src)}" alt="${escapeHtml(p.alt || p.label)}" class="w-full h-44 object-cover rounded">` : `
+            <div class="w-full h-44 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[32px]" aria-hidden="true">photo_camera</span>
+            </div>`}
+          <div class="flex items-center justify-between gap-gutter-xs px-gutter-xs">
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface truncate">${escapeHtml(p.label)} · ${escapeHtml(formatMonthDay(p.date))}</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary tabular-nums">${escapeHtml(p.tag || formatTime12(p.time))}</span>
+            </div>
+            <div class="flex items-center gap-0.5 shrink-0">
+              <button type="button" onclick="openPhotoModal('${escapeHtml(p.id)}')" aria-label="Edit photo ${escapeHtml(p.label)}" class="p-1 rounded text-light-on-surface-variant hover:text-light-primary">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+              </button>
+              <button type="button" onclick="deletePhoto('${escapeHtml(p.id)}')" aria-label="Delete photo ${escapeHtml(p.label)}" class="p-1 rounded text-light-on-surface-variant hover:text-light-error">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete_outline</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderMeals() {
+      const settings = getSettings();
+      const entry = getEntryForDate(settings.date);
+      const meals = entry.meals || [];
+      const badge = document.getElementById('meal-count-badge');
+      badge.textContent = `${meals.length} logged`;
+
+      const list = document.getElementById('meal-list');
+      if (!meals.length) {
+        list.innerHTML = `
+          <div class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg text-center">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">No meals logged for this date yet. Tap Log meal to add your first one.</p>
+          </div>`;
+        return;
+      }
+
+      list.innerHTML = meals.map(m => `
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+          ${m.img ? `<img src="${escapeHtml(m.img)}" alt="${escapeHtml(m.alt || m.name)}" class="w-16 h-16 shrink-0 object-cover rounded">` : `
+            <div class="w-16 h-16 shrink-0 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">restaurant</span>
+            </div>`}
+          <div class="flex flex-col gap-gutter-xs min-w-0 flex-1">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">${escapeHtml(m.type)}</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${escapeHtml(formatMonthDay(m.date || settings.date))} · ${escapeHtml(formatTime12(m.time))}</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${escapeHtml(m.name)}</h3>
+            ${m.notes ? `<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${escapeHtml(m.notes)}</p>` : ''}
+          </div>
+          <div class="flex flex-col items-center gap-1 shrink-0">
+            <button type="button" onclick="openMealSheet('${escapeHtml(m.id)}')" aria-label="Edit meal ${escapeHtml(m.name)}" class="p-1 rounded text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+            </button>
+            <button type="button" onclick="deleteMeal('${escapeHtml(m.id)}')" aria-label="Delete meal ${escapeHtml(m.name)}" class="p-1 rounded text-light-on-surface-variant hover:text-light-error">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete_outline</span>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Date & Time Modal
+    function openDateTimeModal() {
+      const s = getSettings();
+      document.getElementById('setting-journal-date').value = s.date;
+      document.getElementById('setting-journal-time').value = s.time;
+      document.getElementById('setting-day-num').value = s.dayNum;
+      document.getElementById('datetime-sheet').classList.remove('hidden');
+    }
+
+    function closeDateTimeModal() {
+      document.getElementById('datetime-sheet').classList.add('hidden');
+    }
+
+    function saveDateTimeSettings(e) {
+      e.preventDefault();
+      const date = document.getElementById('setting-journal-date').value;
+      const time = document.getElementById('setting-journal-time').value;
+      const dayNum = parseInt(document.getElementById('setting-day-num').value, 10) || 1;
+      saveSettings({ date, time, dayNum });
+      renderHeader();
+      loadJournalFields();
+      renderMeals();
+      closeDateTimeModal();
+    }
+
+    // Progress Photo Modal
+    function openPhotoModal(id) {
+      const photos = getPhotos();
+      const existing = id ? photos.find(p => p.id === id) : null;
+      const s = getSettings();
+      document.getElementById('photo-sheet-title').textContent = existing ? 'Edit progress photo' : 'Add progress photo';
+      document.getElementById('edit-photo-id').value = existing ? existing.id : '';
+      document.getElementById('photo-label').value = existing ? existing.label : `Day ${s.dayNum}`;
+      document.getElementById('photo-tag').value = existing ? existing.tag : `Day ${s.dayNum}`;
+      document.getElementById('photo-date').value = existing ? existing.date : s.date;
+      document.getElementById('photo-time').value = existing ? existing.time : s.time;
+      document.getElementById('photo-file').value = '';
+      document.getElementById('photo-sheet').classList.remove('hidden');
+    }
+
+    function closePhotoModal() {
+      document.getElementById('photo-sheet').classList.add('hidden');
+    }
+
+    function savePhoto(e) {
+      e.preventDefault();
+      const id = document.getElementById('edit-photo-id').value;
+      const label = document.getElementById('photo-label').value.trim();
+      const tag = document.getElementById('photo-tag').value.trim();
+      const date = document.getElementById('photo-date').value;
+      const time = document.getElementById('photo-time').value;
+      const fileInput = document.getElementById('photo-file');
+
+      const commitPhoto = (dataUrl) => {
+        const photos = getPhotos();
+        if (id) {
+          const idx = photos.findIndex(p => p.id === id);
+          if (idx !== -1) {
+            photos[idx] = {
+              ...photos[idx],
+              label,
+              tag,
+              date,
+              time,
+              src: dataUrl || photos[idx].src
+            };
+          }
+        } else {
+          photos.push({
+            id: `photo-${Date.now()}`,
+            label,
+            tag,
+            date,
+            time,
+            src: dataUrl || 'https://lh3.googleusercontent.com/aida/ALJJyrD8WgulfahvE1aSKgfx12aEXBtF-nzKp6qvL0sHqRptpQDgtGqGe2EM8CLpH9fLEP5KFR1-WyxSDAeUzWJa9gECmJ660aEkMPbopKmz1g43DElHsrhQYsFdfQZXIVlM8wwGpUuG_0BKbmMM3jZ67jKUxNQZh4WckdS-4VK2P8xXtPnGZKXjpZ11whj9PJI9mCmnVfp8ma-Xq25t4StfkC4Gz_XEimcfpapepY8sOcIRYfZyp5PyJfwbSQ',
+            alt: `${label} progress photo`
+          });
+        }
+        savePhotos(photos);
+        renderPhotos();
+        closePhotoModal();
+      };
+
+      if (fileInput.files && fileInput.files[0]) {
+        const reader = new FileReader();
+        reader.onload = () => commitPhoto(reader.result);
+        reader.readAsDataURL(fileInput.files[0]);
+      } else {
+        commitPhoto(null);
+      }
+    }
+
+    function deletePhoto(id) {
+      const photos = getPhotos().filter(p => p.id !== id);
+      savePhotos(photos);
+      renderPhotos();
+    }
+
+    // Meal Modal (Unlimited Meals)
+    function openMealSheet(id) {
+      const s = getSettings();
+      const entry = getEntryForDate(s.date);
+      const existing = id ? (entry.meals || []).find(m => m.id === id) : null;
+      document.getElementById('meal-sheet-title').textContent = existing ? 'Edit meal' : 'Log what you ate';
+      document.getElementById('edit-meal-id').value = existing ? existing.id : '';
+      document.getElementById('new-meal-type').value = existing ? existing.type : 'Dinner';
+      document.getElementById('new-meal-date').value = existing ? (existing.date || s.date) : s.date;
+      document.getElementById('new-meal-time').value = existing ? existing.time : s.time;
+      document.getElementById('new-meal-name').value = existing ? existing.name : '';
+      document.getElementById('new-meal-notes').value = existing ? (existing.notes || '') : '';
+      document.getElementById('meal-sheet').classList.remove('hidden');
+    }
+
+    function closeMealSheet() {
+      document.getElementById('meal-sheet').classList.add('hidden');
+    }
+
+    function saveMeal(e) {
+      e.preventDefault();
+      const s = getSettings();
+      const entry = getEntryForDate(s.date);
+      const meals = entry.meals || [];
+      const id = document.getElementById('edit-meal-id').value;
+      const type = document.getElementById('new-meal-type').value.trim() || 'Meal';
+      const date = document.getElementById('new-meal-date').value || s.date;
+      const time = document.getElementById('new-meal-time').value || s.time;
+      const name = document.getElementById('new-meal-name').value.trim();
+      const notes = document.getElementById('new-meal-notes').value.trim();
+      if (!name) return;
+
+      if (id) {
+        const idx = meals.findIndex(m => m.id === id);
+        if (idx !== -1) {
+          meals[idx] = { ...meals[idx], type, date, time, name, notes };
+        }
+      } else {
+        meals.push({
+          id: `meal-${Date.now()}`,
+          type,
+          date,
+          time,
+          name,
+          notes
+        });
+      }
+
+      entry.meals = meals;
+      saveEntryForDate(s.date, entry);
+      renderMeals();
+      closeMealSheet();
+    }
+
+    function deleteMeal(id) {
+      const s = getSettings();
+      const entry = getEntryForDate(s.date);
+      entry.meals = (entry.meals || []).filter(m => m.id !== id);
+      saveEntryForDate(s.date, entry);
+      renderMeals();
+    }
+
+    // Initialize
+    document.addEventListener('DOMContentLoaded', () => {
+      renderHeader();
+      loadJournalFields();
+      renderPhotos();
+      renderMeals();
+    });
+  </script>
+
+
+</body></html>

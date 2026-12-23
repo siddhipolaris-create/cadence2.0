@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Personal discipline, routine alarms, multi-horizon goals, INR finance tracking, daily journaling, and weekly/monthly reviews synced with Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

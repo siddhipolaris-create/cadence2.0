@@ -1,0 +1,441 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadence — Calendar &amp; Alarm Settings</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8708cb0de7a834a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#1A8392',
+        'success': '#1A5F9E',
+        'warning': '#006875',
+        'light-primary': '#00477D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1A5F9E',
+        'light-on-primary-container': '#BDD8FF',
+        'light-secondary': '#006875',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D2F7FF',
+        'light-on-secondary-container': '#00363E',
+        'light-tertiary': '#6B3800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FAFD',
+        'light-on-background': '#171C1F',
+        'light-surface': '#F6FAFD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F4F7',
+        'light-surface-container': '#EAEEF1',
+        'light-surface-container-high': '#E5E9EC',
+        'light-on-surface': '#171C1F',
+        'light-surface-variant': '#DDE3EE',
+        'light-on-surface-variant': '#414750',
+        'light-outline': '#727781',
+        'light-outline-variant': '#C1C7D2',
+        'dark-primary': '#A1C9FF',
+        'dark-on-primary': '#00325A',
+        'dark-primary-container': '#1A5F9E',
+        'dark-on-primary-container': '#BDD8FF',
+        'dark-secondary': '#7BD4E4',
+        'dark-on-secondary': '#00363E',
+        'dark-secondary-container': '#007887',
+        'dark-on-secondary-container': '#D0F7FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#0F1416',
+        'dark-on-background': '#DFE3E6',
+        'dark-surface': '#0F1416',
+        'dark-surface-container-lowest': '#0A0F11',
+        'dark-surface-container-low': '#171C1F',
+        'dark-surface-container': '#1B2023',
+        'dark-surface-container-high': '#262B2D',
+        'dark-on-surface': '#DFE3E6',
+        'dark-surface-variant': '#414750',
+        'dark-on-surface-variant': '#C1C7D2',
+        'dark-outline': '#8B919B',
+        'dark-outline-variant': '#414750',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Zilla Slab"', 'sans-serif'],
+        'headline': ['"Zilla Slab"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-24">
+    <!-- Butterfly Nebula Background -->
+    <div aria-hidden="true" class="fixed inset-0 max-w-[390px] mx-auto pointer-events-none z-0">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQ0VmL3nQBs-5HblwbCgYf8xgylicZ6cqCKmp42w3r4bZ6TxVjeQGO3PNolME6QDtPRfJgJ4Re7j9QDKXT7-us6WCvl8NVkNiK68-NOppFQFRFhJHxq-Z09vp1lmBpac_1qO6SV-k7vk5JuZhY7u7VreAMJV7TnX8HhBk4RGOn22rl1otb0Xe9rH60ti_rqhYxoedxVF2uOmLaWvo2L4aTOyHTZGO2zVuYVgKOVXDCnoOENz2PrNQpMa7X" alt class="w-full h-full object-cover opacity-35" data-stitch-original-src="27adb1241b8b3ff8===../../uploads/image-1a16ab.png">
+      <div class="absolute inset-0 bg-light-surface/65"></div>
+    </div>
+
+    <!-- Contextual Header -->
+    <header class="px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between gap-gutter-sm bg-light-surface/85 sticky top-0 z-20 border-b border-light-outline-variant/60">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../today-routine/TodayRoutine.html" aria-label="Back to Today&#39;s To dos" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </a>
+        <div class="flex flex-col">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Preferences</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Calendar &amp; Alarms</h1>
+        </div>
+      </div>
+
+      <!-- COMPONENT: badge-status -->
+      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-variant text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[14px] text-light-primary" aria-hidden="true">sync</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Live</span>
+      </span>
+    </header>
+
+    <main class="relative z-10 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Google Calendar Sync Section -->
+      <section aria-labelledby="gcal-section-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="gcal-section-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Google Calendar sync</h2>
+          <button type="button" onclick="triggerSync(this)" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Sync now</span>
+          </button>
+        </div>
+
+        <!-- Account Card -->
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="w-9 h-9 shrink-0 rounded-full bg-light-surface-variant text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">alex.morgan@gmail.com</span>
+                <span id="last-synced-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Connected · Last synced 2m ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-gutter-sm border-t border-light-outline-variant/60 flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Personal Routine</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Two-way time-block sync</span>
+              </div>
+              <button data-component-id="toggle-standard" data-component-type="toggle" data-component-variant="standard" type="button" role="switch" aria-checked="true" aria-label="Sync Personal Routine calendar" onclick="toggleSwitch(this)" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border border-light-primary bg-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="pointer-events-none inline-block h-5 w-5 translate-x-5 translate-y-[1px] rounded-full bg-light-on-primary transition-transform duration-state-change ease-state-change"></span>
+              </button>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Work Focus Blocks</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Auto-arm alarms for deep work</span>
+              </div>
+              <button data-component-id="toggle-standard" data-component-type="toggle" data-component-variant="standard" type="button" role="switch" aria-checked="true" aria-label="Sync Work Focus Blocks calendar" onclick="toggleSwitch(this)" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border border-light-primary bg-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="pointer-events-none inline-block h-5 w-5 translate-x-5 translate-y-[1px] rounded-full bg-light-on-primary transition-transform duration-state-change ease-state-change"></span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Alarm & Discipline Defaults Section -->
+      <section aria-labelledby="alarm-section-heading" class="flex flex-col gap-gutter-md">
+        <h2 id="alarm-section-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Alarm &amp; reminder defaults</h2>
+
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+
+          <!-- Alarm Sound Picker -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Alarm sound</span>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <button type="button" onclick="selectSound(this)" class="sound-option flex items-center justify-between px-gutter-md py-gutter-sm rounded border border-light-primary bg-light-secondary-container text-light-on-secondary-container transition-colors duration-state-change">
+                <span data-design-text-token="body-md" class="font-body text-body-md">Ocean Tide</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">volume_up</span>
+              </button>
+              <button type="button" onclick="selectSound(this)" class="sound-option flex items-center justify-between px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface text-light-on-surface-variant transition-colors duration-state-change">
+                <span data-design-text-token="body-md" class="font-body text-body-md">Crisp Bell</span>
+                <span class="material-symbols-outlined text-[16px] hidden" aria-hidden="true">volume_up</span>
+              </button>
+              <button type="button" onclick="selectSound(this)" class="sound-option flex items-center justify-between px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface text-light-on-surface-variant transition-colors duration-state-change">
+                <span data-design-text-token="body-md" class="font-body text-body-md">Coastal Chime</span>
+                <span class="material-symbols-outlined text-[16px] hidden" aria-hidden="true">volume_up</span>
+              </button>
+              <button type="button" onclick="selectSound(this)" class="sound-option flex items-center justify-between px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface text-light-on-surface-variant transition-colors duration-state-change">
+                <span data-design-text-token="body-md" class="font-body text-body-md">Vibrate Only</span>
+                <span class="material-symbols-outlined text-[16px] hidden" aria-hidden="true">volume_up</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Advance Reminder Lead Time -->
+          <div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/60">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Advance reminder</span>
+            <div class="grid grid-cols-4 gap-gutter-xs">
+              <button type="button" onclick="selectLeadTime(this)" class="lead-option py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-on-surface-variant transition-colors duration-state-change">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">5m</span>
+              </button>
+              <button type="button" onclick="selectLeadTime(this)" class="lead-option py-gutter-xs rounded border border-light-primary bg-light-primary text-light-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">10m</span>
+              </button>
+              <button type="button" onclick="selectLeadTime(this)" class="lead-option py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-on-surface-variant transition-colors duration-state-change">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">15m</span>
+              </button>
+              <button type="button" onclick="selectLeadTime(this)" class="lead-option py-gutter-xs rounded border border-light-outline-variant bg-light-surface text-light-on-surface-variant transition-colors duration-state-change">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">30m</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Strict Discipline Mode -->
+          <div class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/60">
+            <div class="flex flex-col">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Strict discipline lock</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Require check-off to silence alarm</span>
+            </div>
+            <button data-component-id="toggle-standard" data-component-type="toggle" data-component-variant="standard" type="button" role="switch" aria-checked="true" aria-label="Enable strict discipline lock" onclick="toggleSwitch(this)" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border border-light-primary bg-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="pointer-events-none inline-block h-5 w-5 translate-x-5 translate-y-[1px] rounded-full bg-light-on-primary transition-transform duration-state-change ease-state-change"></span>
+            </button>
+          </div>
+
+          <!-- Snooze Limit -->
+          <div class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/60">
+            <div class="flex flex-col">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Limit snooze to 1x</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Max 10m grace period per block</span>
+            </div>
+            <button data-component-id="toggle-standard" data-component-type="toggle" data-component-variant="standard" type="button" role="switch" aria-checked="true" aria-label="Limit snooze to once" onclick="toggleSwitch(this)" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border border-light-primary bg-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="pointer-events-none inline-block h-5 w-5 translate-x-5 translate-y-[1px] rounded-full bg-light-on-primary transition-transform duration-state-change ease-state-change"></span>
+            </button>
+          </div>
+
+          <!-- Daily Quote Schedule -->
+          <div class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/60">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Quote refresh time</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Synced with wake-up window</span>
+            </div>
+            <select id="quote-time-select" onchange="saveQuoteTime(this.value)" aria-label="Daily quote refresh time" class="rounded bg-light-surface border border-light-outline-variant px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-primary focus:border-light-primary focus:ring-0">
+              <option value="07:30 AM">07:30 AM</option>
+              <option value="08:00 AM" selected>08:00 AM</option>
+              <option value="08:30 AM">08:30 AM</option>
+              <option value="09:00 AM">09:00 AM</option>
+            </select>
+          </div>
+
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Shared Bottom Navigation Bar (5 Primary Sections) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 max-w-[390px] mx-auto z-30 bg-light-surface-container-lowest/95 border-t border-light-outline-variant px-gutter-sm py-gutter-sm grid grid-cols-5 items-center">
+      <a href="../life-dashboard/LifeDashboard.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">dashboard</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Life</span>
+      </a>
+      <a href="../today-routine/TodayRoutine.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">today</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Today</span>
+      </a>
+      <a href="../goals-priorities/GoalsPriorities.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">flag</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Goals</span>
+      </a>
+      <a href="../finance-hub/FinanceHub.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_balance_wallet</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Finance</span>
+      </a>
+      <a href="../daily-journal/DailyJournal.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">edit_note</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Journal</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    const SETTINGS_KEY = 'cadence_alarm_settings';
+    const defaultSettings = {
+      sound: 'Ocean Tide',
+      leadTime: '10m',
+      strictLock: true,
+      snoozeLimit: true,
+      quoteTime: '08:00 AM'
+    };
+
+    function safeRead(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeWrite(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch (e) {}
+    }
+
+    let settings = safeRead(SETTINGS_KEY, defaultSettings);
+
+    function toggleSwitch(switchBtn) {
+      const isChecked = switchBtn.getAttribute('aria-checked') === 'true';
+      const thumb = switchBtn.querySelector('span');
+      const next = !isChecked;
+      if (!next) {
+        switchBtn.setAttribute('aria-checked', 'false');
+        switchBtn.classList.remove('border-light-primary', 'bg-light-primary');
+        switchBtn.classList.add('border-light-outline-variant', 'bg-light-surface-container-high');
+        thumb.classList.remove('translate-x-5', 'bg-light-on-primary');
+        thumb.classList.add('translate-x-0.5', 'bg-light-on-surface-variant');
+      } else {
+        switchBtn.setAttribute('aria-checked', 'true');
+        switchBtn.classList.add('border-light-primary', 'bg-light-primary');
+        switchBtn.classList.remove('border-light-outline-variant', 'bg-light-surface-container-high');
+        thumb.classList.add('translate-x-5', 'bg-light-on-primary');
+        thumb.classList.remove('translate-x-0.5', 'bg-light-on-surface-variant');
+      }
+      const label = switchBtn.getAttribute('aria-label') || '';
+      if (label.includes('strict')) settings.strictLock = next;
+      if (label.includes('snooze')) settings.snoozeLimit = next;
+      safeWrite(SETTINGS_KEY, settings);
+    }
+
+    function selectSound(btn) {
+      document.querySelectorAll('.sound-option').forEach(el => {
+        el.classList.remove('border-light-primary', 'bg-light-secondary-container', 'text-light-on-secondary-container');
+        el.classList.add('border-light-outline-variant', 'bg-light-surface', 'text-light-on-surface-variant');
+        el.querySelector('.material-symbols-outlined').classList.add('hidden');
+      });
+      btn.classList.add('border-light-primary', 'bg-light-secondary-container', 'text-light-on-secondary-container');
+      btn.classList.remove('border-light-outline-variant', 'bg-light-surface', 'text-light-on-surface-variant');
+      btn.querySelector('.material-symbols-outlined').classList.remove('hidden');
+      settings.sound = btn.querySelector('span[data-design-text-token]').textContent.trim();
+      safeWrite(SETTINGS_KEY, settings);
+    }
+
+    function selectLeadTime(btn) {
+      document.querySelectorAll('.lead-option').forEach(el => {
+        el.classList.remove('border-light-primary', 'bg-light-primary', 'text-light-on-primary');
+        el.classList.add('border-light-outline-variant', 'bg-light-surface', 'text-light-on-surface-variant');
+      });
+      btn.classList.add('border-light-primary', 'bg-light-primary', 'text-light-on-primary');
+      btn.classList.remove('border-light-outline-variant', 'bg-light-surface', 'text-light-on-surface-variant');
+      settings.leadTime = btn.querySelector('span').textContent.trim();
+      safeWrite(SETTINGS_KEY, settings);
+    }
+
+    function saveQuoteTime(val) {
+      settings.quoteTime = val;
+      safeWrite(SETTINGS_KEY, settings);
+    }
+
+    function triggerSync(btn) {
+      const label = btn.querySelector('span');
+      label.textContent = 'Syncing...';
+      setTimeout(() => {
+        label.textContent = 'Synced';
+        document.getElementById('last-synced-text').textContent = 'Connected · Last synced just now';
+        setTimeout(() => { label.textContent = 'Sync now'; }, 1500);
+      }, 600);
+    }
+
+    function initSettings() {
+      const qt = document.getElementById('quote-time-select');
+      if (qt && settings.quoteTime) qt.value = settings.quoteTime;
+      document.querySelectorAll('.sound-option').forEach(el => {
+        if (el.querySelector('span[data-design-text-token]').textContent.trim() === settings.sound) {
+          selectSound(el);
+        }
+      });
+      document.querySelectorAll('.lead-option').forEach(el => {
+        if (el.querySelector('span').textContent.trim() === settings.leadTime) {
+          selectLeadTime(el);
+        }
+      });
+    }
+
+    initSettings();
+  </script>
+
+
+</body></html>

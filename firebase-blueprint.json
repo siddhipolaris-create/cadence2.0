@@ -1,0 +1,398 @@
+{
+  "entities": {
+    "Settings": {
+      "title": "Settings",
+      "description": "User preferences for theme, alarms, sleep window, Google Calendar sync toggle, journal date/time, and active quote.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "theme": { "type": "string", "enum": ["light", "dark"] },
+        "calendarConnected": { "type": "boolean" },
+        "syncPersonalRoutine": { "type": "boolean" },
+        "syncWorkFocus": { "type": "boolean" },
+        "alarmSound": { "type": "string", "enum": ["Ocean Tide", "Crisp Bell", "Coastal Chime", "Vibrate Only"] },
+        "leadTime": { "type": "string", "enum": ["5m", "10m", "15m", "30m"] },
+        "strictLock": { "type": "boolean" },
+        "snoozeLimit": { "type": "boolean" },
+        "quoteTime": { "type": "string", "minLength": 4, "maxLength": 20 },
+        "sleepTime": { "type": "string", "minLength": 3, "maxLength": 40 },
+        "sleepDuration": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "journalDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "journalTime": { "type": "string", "pattern": "^\\d{2}:\\d{2}$", "maxLength": 5 },
+        "journalDayNum": { "type": "number" },
+        "activeQuoteText": { "type": "string", "minLength": 1, "maxLength": 400 },
+        "activeQuoteAuthor": { "type": "string", "maxLength": 120 },
+        "seeded": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "theme",
+        "calendarConnected",
+        "syncPersonalRoutine",
+        "syncWorkFocus",
+        "alarmSound",
+        "leadTime",
+        "strictLock",
+        "snoozeLimit",
+        "quoteTime",
+        "sleepTime",
+        "sleepDuration",
+        "journalDate",
+        "journalTime",
+        "journalDayNum",
+        "activeQuoteText",
+        "activeQuoteAuthor",
+        "seeded",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "PillarSummary": {
+      "title": "PillarSummary",
+      "description": "Quantitative snapshot for the user's five life pillars.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "healthWeight": { "type": "string", "maxLength": 16 },
+        "healthTargetWeight": { "type": "string", "maxLength": 16 },
+        "healthWorkouts": { "type": "number" },
+        "synexaLeads": { "type": "number" },
+        "synexaCalls": { "type": "number" },
+        "synexaMeetings": { "type": "number" },
+        "synexaClients": { "type": "number" },
+        "hustlesYt": { "type": "number" },
+        "hustlesIg": { "type": "number" },
+        "hustlesProjects": { "type": "number" },
+        "spiritTemple": { "type": "number" },
+        "spiritReadingMins": { "type": "number" },
+        "spiritJournalEntries": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "healthWeight",
+        "healthTargetWeight",
+        "healthWorkouts",
+        "synexaLeads",
+        "synexaCalls",
+        "synexaMeetings",
+        "synexaClients",
+        "hustlesYt",
+        "hustlesIg",
+        "hustlesProjects",
+        "spiritTemple",
+        "spiritReadingMins",
+        "spiritJournalEntries",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FinanceSummary": {
+      "title": "FinanceSummary",
+      "description": "Cash savings total and Feb 2027 budget transition allocations in INR.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "cashSavings": { "type": "number" },
+        "febAllocSave": { "type": "number" },
+        "febAllocExp": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "cashSavings", "febAllocSave", "febAllocExp", "createdAt", "updatedAt"]
+    },
+    "RoutineBlock": {
+      "title": "RoutineBlock",
+      "description": "Scheduled daily routine block with alarm toggle, priority level, and completion status.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "timeWindow": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "notes": { "type": "string", "maxLength": 300 },
+        "priority": { "type": "string", "enum": ["P1", "P2", "P3", "Fixed"] },
+        "completed": { "type": "boolean" },
+        "alarm": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["On time", "Completed", "Fixed shift", "Pending", "Missed"] },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "title",
+        "timeWindow",
+        "notes",
+        "priority",
+        "completed",
+        "alarm",
+        "status",
+        "sortOrder",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Goal": {
+      "title": "Goal",
+      "description": "Multi-timeline goal linked to a life pillar, optional parent goal, and bounded milestones list.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "timeline": { "type": "string", "enum": ["daily", "monthly", "3months", "1year"] },
+        "pillar": {
+          "type": "string",
+          "enum": [
+            "Health & Fitness",
+            "Synexa Solutions",
+            "Side Hustles & Content",
+            "Spirituality & Wellbeing",
+            "Financial Growth"
+          ]
+        },
+        "priority": { "type": "string", "enum": ["P1", "P2", "P3"] },
+        "startDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "targetDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "currentValue": { "type": "number" },
+        "targetValue": { "type": "number" },
+        "unit": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "notes": { "type": "string", "maxLength": 300 },
+        "linkedGoalId": { "type": "string", "maxLength": 128 },
+        "milestones": { "type": "array" },
+        "completed": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "title",
+        "timeline",
+        "pillar",
+        "priority",
+        "startDate",
+        "targetDate",
+        "currentValue",
+        "targetValue",
+        "unit",
+        "notes",
+        "linkedGoalId",
+        "milestones",
+        "completed",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "IncomeRecord": {
+      "title": "IncomeRecord",
+      "description": "Recorded income entry in INR.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "category": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "source": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "amount": { "type": "number" },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "recurring": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "category", "source", "amount", "date", "recurring", "createdAt", "updatedAt"]
+    },
+    "ExpenseRecord": {
+      "title": "ExpenseRecord",
+      "description": "Recorded expense entry in INR.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "category": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "amount": { "type": "number" },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "category", "description", "amount", "date", "createdAt", "updatedAt"]
+    },
+    "FixedDeposit": {
+      "title": "FixedDeposit",
+      "description": "Fixed Deposit (FD) entry towards the 5 x ₹20,000 target.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "bank": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "principal": { "type": "number" },
+        "maturity": { "type": "string", "maxLength": 40 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "bank", "principal", "maturity", "createdAt", "updatedAt"]
+    },
+    "GoldContribution": {
+      "title": "GoldContribution",
+      "description": "Monthly Gold / Bhishi contribution entry.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "month": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "amount": { "type": "number" },
+        "status": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "month", "amount", "status", "createdAt", "updatedAt"]
+    },
+    "JournalEntry": {
+      "title": "JournalEntry",
+      "description": "Daily gratitude, reflection passage, tomorrow notes, and body stats keyed by YYYY-MM-DD.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "dateKey": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "gratitude1": { "type": "string", "maxLength": 240 },
+        "gratitude2": { "type": "string", "maxLength": 240 },
+        "gratitude3": { "type": "string", "maxLength": 240 },
+        "passage": { "type": "string", "maxLength": 4000 },
+        "tomorrowNotes": { "type": "string", "maxLength": 2000 },
+        "weight": { "type": "string", "maxLength": 16 },
+        "height": { "type": "string", "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "dateKey",
+        "gratitude1",
+        "gratitude2",
+        "gratitude3",
+        "passage",
+        "tomorrowNotes",
+        "weight",
+        "height",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "MealLog": {
+      "title": "MealLog",
+      "description": "Individual meal entry logged for a specific date.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "dateKey": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "type": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "time": { "type": "string", "pattern": "^\\d{2}:\\d{2}$", "maxLength": 5 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "notes": { "type": "string", "maxLength": 240 },
+        "img": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "dateKey", "type", "time", "name", "notes", "img", "createdAt", "updatedAt"]
+    },
+    "ProgressPhoto": {
+      "title": "ProgressPhoto",
+      "description": "Progress check-in photo metadata with bounded thumbnail data URL or static asset path.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "tag": { "type": "string", "maxLength": 40 },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "time": { "type": "string", "pattern": "^\\d{2}:\\d{2}$", "maxLength": 5 },
+        "src": { "type": "string", "maxLength": 150000 },
+        "alt": { "type": "string", "maxLength": 160 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "label", "tag", "date", "time", "src", "alt", "createdAt", "updatedAt"]
+    },
+    "Review": {
+      "title": "Review",
+      "description": "Weekly or monthly discipline and financial reflection record.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "reviewType": { "type": "string", "enum": ["weekly", "monthly"] },
+        "periodKey": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "wins": { "type": "string", "maxLength": 2000 },
+        "challenges": { "type": "string", "maxLength": 2000 },
+        "nextPriorities": { "type": "string", "maxLength": 2000 },
+        "summary": { "type": "string", "maxLength": 2000 },
+        "financeNotes": { "type": "string", "maxLength": 2000 },
+        "adjustments": { "type": "string", "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "reviewType",
+        "periodKey",
+        "wins",
+        "challenges",
+        "nextPriorities",
+        "summary",
+        "financeNotes",
+        "adjustments",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/settings/{docId}": {
+      "schema": { "$ref": "#/entities/Settings" },
+      "description": "User preferences singleton document keyed by 'preferences'."
+    },
+    "/users/{userId}/pillars/{docId}": {
+      "schema": { "$ref": "#/entities/PillarSummary" },
+      "description": "Five life pillars quantitative snapshot keyed by 'summary'."
+    },
+    "/users/{userId}/financeState/{docId}": {
+      "schema": { "$ref": "#/entities/FinanceSummary" },
+      "description": "Cash savings and Feb 2027 budget transition state keyed by 'summary'."
+    },
+    "/users/{userId}/routineBlocks/{blockId}": {
+      "schema": { "$ref": "#/entities/RoutineBlock" },
+      "description": "User's scheduled daily routine blocks and alarm toggles."
+    },
+    "/users/{userId}/goals/{goalId}": {
+      "schema": { "$ref": "#/entities/Goal" },
+      "description": "User's daily, monthly, 3-month, and 1-year goals."
+    },
+    "/users/{userId}/incomes/{incomeId}": {
+      "schema": { "$ref": "#/entities/IncomeRecord" },
+      "description": "User's income ledger records in INR."
+    },
+    "/users/{userId}/expenses/{expenseId}": {
+      "schema": { "$ref": "#/entities/ExpenseRecord" },
+      "description": "User's expense ledger records in INR."
+    },
+    "/users/{userId}/fixedDeposits/{fdId}": {
+      "schema": { "$ref": "#/entities/FixedDeposit" },
+      "description": "User's fixed deposits towards the 5 x ₹20,000 goal."
+    },
+    "/users/{userId}/goldContributions/{goldId}": {
+      "schema": { "$ref": "#/entities/GoldContribution" },
+      "description": "User's Gold / Bhishi contribution history."
+    },
+    "/users/{userId}/journals/{dateKey}": {
+      "schema": { "$ref": "#/entities/JournalEntry" },
+      "description": "Daily journal reflection entries keyed by YYYY-MM-DD."
+    },
+    "/users/{userId}/meals/{mealId}": {
+      "schema": { "$ref": "#/entities/MealLog" },
+      "description": "User's unlimited meal logs across dates."
+    },
+    "/users/{userId}/progressPhotos/{photoId}": {
+      "schema": { "$ref": "#/entities/ProgressPhoto" },
+      "description": "User's progress photo metadata and compressed thumbnails."
+    },
+    "/users/{userId}/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/Review" },
+      "description": "Weekly and monthly reviews keyed by period identifier."
+    }
+  }
+}

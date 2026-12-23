@@ -1,0 +1,861 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadence — Goals &amp; Priorities</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8708cb0de7a834a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#1A8392',
+        'success': '#1A5F9E',
+        'warning': '#006875',
+        'light-primary': '#00477D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1A5F9E',
+        'light-on-primary-container': '#BDD8FF',
+        'light-secondary': '#006875',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D2F7FF',
+        'light-on-secondary-container': '#00363E',
+        'light-tertiary': '#6B3800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FAFD',
+        'light-on-background': '#171C1F',
+        'light-surface': '#F6FAFD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F4F7',
+        'light-surface-container': '#EAEEF1',
+        'light-surface-container-high': '#E5E9EC',
+        'light-on-surface': '#171C1F',
+        'light-surface-variant': '#DDE3EE',
+        'light-on-surface-variant': '#414750',
+        'light-outline': '#727781',
+        'light-outline-variant': '#C1C7D2',
+        'dark-primary': '#A1C9FF',
+        'dark-on-primary': '#00325A',
+        'dark-primary-container': '#1A5F9E',
+        'dark-on-primary-container': '#BDD8FF',
+        'dark-secondary': '#7BD4E4',
+        'dark-on-secondary': '#00363E',
+        'dark-secondary-container': '#007887',
+        'dark-on-secondary-container': '#D0F7FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#0F1416',
+        'dark-on-background': '#DFE3E6',
+        'dark-surface': '#0F1416',
+        'dark-surface-container-lowest': '#0A0F11',
+        'dark-surface-container-low': '#171C1F',
+        'dark-surface-container': '#1B2023',
+        'dark-surface-container-high': '#262B2D',
+        'dark-on-surface': '#DFE3E6',
+        'dark-surface-variant': '#414750',
+        'dark-on-surface-variant': '#C1C7D2',
+        'dark-outline': '#8B919B',
+        'dark-outline-variant': '#414750',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Zilla Slab"', 'sans-serif'],
+        'headline': ['"Zilla Slab"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface dark:bg-dark-surface flex flex-col relative pb-24">
+    <!-- Butterfly Nebula Background -->
+    <div aria-hidden="true" class="fixed inset-0 max-w-[390px] mx-auto pointer-events-none z-0">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQ0VmL3nQBs-5HblwbCgYf8xgylicZ6cqCKmp42w3r4bZ6TxVjeQGO3PNolME6QDtPRfJgJ4Re7j9QDKXT7-us6WCvl8NVkNiK68-NOppFQFRFhJHxq-Z09vp1lmBpac_1qO6SV-k7vk5JuZhY7u7VreAMJV7TnX8HhBk4RGOn22rl1otb0Xe9rH60ti_rqhYxoedxVF2uOmLaWvo2L4aTOyHTZGO2zVuYVgKOVXDCnoOENz2PrNQpMa7X" alt class="w-full h-full object-cover opacity-35 dark:opacity-25" data-stitch-original-src="27adb1241b8b3ff8===../../uploads/image-1a16ab.png">
+      <div class="absolute inset-0 bg-light-surface/65 dark:bg-dark-surface/80"></div>
+    </div>
+
+    <!-- Top App Header -->
+    <header class="px-page-margin pt-gutter-xl pb-gutter-md flex flex-col gap-gutter-md bg-light-surface/85 dark:bg-dark-surface/90 sticky top-0 z-20 border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Multi-Timeline</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Goals &amp; Priorities</h1>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs">
+          <button type="button" onclick="toggleTheme()" aria-label="Toggle light or dark theme" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-variant dark:hover:bg-dark-surface-variant transition-colors duration-state-change">
+            <span id="theme-icon" class="material-symbols-outlined text-[20px]">dark_mode</span>
+          </button>
+          <a href="../weekly-discipline/WeeklyDiscipline.html" aria-label="Weekly and monthly reviews" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-variant dark:hover:bg-dark-surface-variant transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">insights</span>
+          </a>
+          <a href="../calendar-alarm-settings/CalendarAlarmSettings.html" aria-label="Calendar and alarm settings" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-variant dark:hover:bg-dark-surface-variant transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">tune</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 4-Timeline Segmented Switcher -->
+      <nav aria-label="Goal horizon switcher" class="grid grid-cols-4 p-gutter-xs rounded-full bg-light-surface-container/90 dark:bg-dark-surface-container/90 border border-light-outline-variant dark:border-dark-outline-variant">
+        <button id="tab-daily" type="button" onclick="switchHorizon(&#39;daily&#39;)" class="py-gutter-xs px-gutter-xs rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant/50 dark:border-dark-outline-variant/50 transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Daily</span>
+        </button>
+        <button id="tab-monthly" type="button" onclick="switchHorizon(&#39;monthly&#39;)" class="py-gutter-xs px-gutter-xs rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Monthly</span>
+        </button>
+        <button id="tab-3months" type="button" onclick="switchHorizon(&#39;3months&#39;)" class="py-gutter-xs px-gutter-xs rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">3 Months</span>
+        </button>
+        <button id="tab-1year" type="button" onclick="switchHorizon(&#39;1year&#39;)" class="py-gutter-xs px-gutter-xs rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">1 Year</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative z-10 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- 4-Timeline Progress Summary -->
+      <section aria-label="Goal horizon overview" class="grid grid-cols-4 gap-gutter-xs">
+        <button type="button" onclick="switchHorizon(&#39;daily&#39;)" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-sm flex flex-col items-start gap-gutter-xs text-left hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low transition-colors duration-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary">Daily</span>
+          <span id="summary-daily" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">1/3</span>
+        </button>
+
+        <button type="button" onclick="switchHorizon(&#39;monthly&#39;)" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-sm flex flex-col items-start gap-gutter-xs text-left hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low transition-colors duration-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary dark:text-dark-secondary">Monthly</span>
+          <span id="summary-monthly" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">1/3</span>
+        </button>
+
+        <button type="button" onclick="switchHorizon(&#39;3months&#39;)" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-sm flex flex-col items-start gap-gutter-xs text-left hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low transition-colors duration-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary">3 Mo</span>
+          <span id="summary-3months" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">0/2</span>
+        </button>
+
+        <button type="button" onclick="switchHorizon(&#39;1year&#39;)" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-sm flex flex-col items-start gap-gutter-xs text-left hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low transition-colors duration-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">1 Year</span>
+          <span id="summary-1year" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">1/3</span>
+        </button>
+      </section>
+
+      <!-- Priority & Pillar Filters -->
+      <section aria-label="Priority and pillar filters" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Filter focus</h2>
+          <select id="pillar-filter" onchange="renderGoals()" aria-label="Filter by Life Pillar" class="rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+            <option value="all">All Pillars</option>
+            <option value="Health &amp; Fitness">Health &amp; Fitness</option>
+            <option value="Synexa Solutions">Synexa Solutions</option>
+            <option value="Side Hustles &amp; Content">Side Hustles &amp; Content</option>
+            <option value="Spirituality &amp; Wellbeing">Spirituality &amp; Wellbeing</option>
+            <option value="Financial Growth">Financial Growth</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-xs">
+          <button type="button" data-filter="all" onclick="filterPriority(&#39;all&#39;, this)" class="priority-filter py-gutter-xs px-gutter-sm rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">All</span>
+          </button>
+          <button type="button" data-filter="P1" onclick="filterPriority(&#39;P1&#39;, this)" class="priority-filter py-gutter-xs px-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">P1 Must</span>
+          </button>
+          <button type="button" data-filter="P2" onclick="filterPriority(&#39;P2&#39;, this)" class="priority-filter py-gutter-xs px-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">P2 Next</span>
+          </button>
+          <button type="button" data-filter="P3" onclick="filterPriority(&#39;P3&#39;, this)" class="priority-filter py-gutter-xs px-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">P3 Later</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Active Horizon Goals List -->
+      <section aria-labelledby="active-horizon-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="active-horizon-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Daily goals</h2>
+          <span id="horizon-subtitle" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Linked tasks sync without double-counting</span>
+        </div>
+
+        <div id="goals-list" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+
+      <!-- Add Goal CTA -->
+      <section aria-label="Add new goal" class="pt-gutter-xs">
+        <button type="button" onclick="openGoalSheet()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Add goal &amp; milestones</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Shared Bottom Navigation Bar (5 Primary Sections) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 max-w-[390px] mx-auto z-30 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-lowest/95 border-t border-light-outline-variant dark:border-dark-outline-variant px-gutter-sm py-gutter-sm grid grid-cols-5 items-center">
+      <a href="../life-dashboard/LifeDashboard.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">dashboard</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Life</span>
+      </a>
+      <a href="../today-routine/TodayRoutine.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">today</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Today</span>
+      </a>
+      <a href="../goals-priorities/GoalsPriorities.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs text-light-primary dark:text-dark-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">flag</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Goals</span>
+      </a>
+      <a href="../finance-hub/FinanceHub.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_balance_wallet</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Finance</span>
+      </a>
+      <a href="../daily-journal/DailyJournal.html" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">edit_note</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Journal</span>
+      </a>
+    </nav>
+
+    <!-- Add Goal Modal Sheet -->
+    <div id="goal-sheet" class="fixed inset-0 z-40 bg-light-on-surface/40 flex items-end justify-center hidden" role="dialog" aria-modal="true" aria-labelledby="goal-sheet-title">
+      <div class="w-full max-w-[390px] max-h-[85vh] overflow-y-auto bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-t border-light-outline-variant dark:border-dark-outline-variant rounded-t-lg p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="goal-sheet-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">New goal</h2>
+          <button type="button" onclick="closeGoalSheet()" aria-label="Close modal" class="p-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+
+        <form onsubmit="addGoal(event)" class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Goal title</span>
+            <input id="new-goal-title" type="text" required placeholder="e.g. Reach 5 FDs of ₹20,000" class="rounded bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+          </label>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Timeline</span>
+              <select id="new-goal-horizon" class="rounded bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+                <option value="daily">Daily</option>
+                <option value="monthly">Monthly</option>
+                <option value="3months">3 Months</option>
+                <option value="1year">1 Year</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Priority</span>
+              <select id="new-goal-priority" class="rounded bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+                <option value="P1">P1 · Must Do</option>
+                <option value="P2">P2 · Should Do</option>
+                <option value="P3">P3 · Nice to Do</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Life Pillar</span>
+            <select id="new-goal-pillar" class="rounded bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+              <option value="Health &amp; Fitness">Health &amp; Fitness</option>
+              <option value="Synexa Solutions">Synexa Solutions</option>
+              <option value="Side Hustles &amp; Content">Side Hustles &amp; Content</option>
+              <option value="Spirituality &amp; Wellbeing">Spirituality &amp; Wellbeing</option>
+              <option value="Financial Growth">Financial Growth</option>
+            </select>
+          </label>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Start date</span>
+              <input id="new-goal-start" type="date" value="2026-12-23" class="rounded bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Target date</span>
+              <input id="new-goal-end" type="date" value="2027-03-31" class="rounded bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Current</span>
+              <input id="new-goal-current" type="number" min="0" value="0" class="rounded bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Target</span>
+              <input id="new-goal-target" type="number" min="1" value="1" class="rounded bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Unit</span>
+              <input id="new-goal-unit" type="text" placeholder="days / ₹ / hrs" value="tasks" class="rounded bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Link to parent goal (optional, prevents double-counting)</span>
+            <select id="new-goal-parent" class="rounded bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+              <option value>None (standalone goal)</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Notes &amp; first milestone</span>
+            <input id="new-goal-notes" type="text" placeholder="e.g. Track daily without missing" class="rounded bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:ring-0">
+          </label>
+
+          <button type="submit" class="w-full py-gutter-md rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Save goal</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'cadence_goals';
+    let currentHorizon = 'daily';
+    let currentPriority = 'all';
+
+    const priorityStyles = {
+      P1: { label: 'P1 · Must Do', classes: 'bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary' },
+      P2: { label: 'P2 · Should Do', classes: 'bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container' },
+      P3: { label: 'P3 · Nice to Do', classes: 'bg-light-surface-variant text-light-on-surface-variant dark:bg-dark-surface-variant dark:text-dark-on-surface-variant' }
+    };
+    const priorityOrder = ['P1', 'P2', 'P3'];
+
+    const horizonMeta = {
+      daily: { heading: 'Daily goals', subtitle: 'Linked tasks sync without double-counting' },
+      monthly: { heading: 'Monthly goals', subtitle: 'December 2026 focus' },
+      '3months': { heading: '3-Month goals', subtitle: 'Q1 2027 milestone sprint' },
+      '1year': { heading: '1-Year goals', subtitle: '2026–2027 North Star' }
+    };
+
+    const defaultGoals = [
+      {
+        id: 'g-d1',
+        title: 'Finish 90m Synexa deep work sprint',
+        timeline: 'daily',
+        pillar: 'Synexa Solutions',
+        priority: 'P1',
+        startDate: '2026-12-23',
+        targetDate: '2026-12-23',
+        currentValue: 0,
+        targetValue: 1,
+        unit: 'session',
+        notes: 'Linked to morning alarm & Google Calendar',
+        linkedGoalId: 'g-m2',
+        milestones: [],
+        completed: false
+      },
+      {
+        id: 'g-d2',
+        title: '60m gym workout & 2L hydration',
+        timeline: 'daily',
+        pillar: 'Health & Fitness',
+        priority: 'P2',
+        startDate: '2026-12-23',
+        targetDate: '2026-12-23',
+        currentValue: 0,
+        targetValue: 1,
+        unit: 'workout',
+        notes: 'Log meal & weight in Journal',
+        linkedGoalId: 'g-m1',
+        milestones: [],
+        completed: false
+      },
+      {
+        id: 'g-d3',
+        title: '15m morning stretch & spiritual reading',
+        timeline: 'daily',
+        pillar: 'Spirituality & Wellbeing',
+        priority: 'P3',
+        startDate: '2026-12-23',
+        targetDate: '2026-12-23',
+        currentValue: 1,
+        targetValue: 1,
+        unit: 'done',
+        notes: 'Completed at 06:30 AM',
+        linkedGoalId: '',
+        milestones: [],
+        completed: true
+      },
+      {
+        id: 'g-m1',
+        title: 'Hit 25 mornings without snoozing',
+        timeline: 'monthly',
+        pillar: 'Health & Fitness',
+        priority: 'P1',
+        startDate: '2026-12-01',
+        targetDate: '2026-12-31',
+        currentValue: 14,
+        targetValue: 25,
+        unit: 'days',
+        notes: 'Morning anchor builds consistency across all pillars',
+        linkedGoalId: '',
+        milestones: [
+          { text: '14-day streak achieved', done: true },
+          { text: 'Reach 25 days by Dec 31', done: false }
+        ],
+        completed: false
+      },
+      {
+        id: 'g-m2',
+        title: 'Deliver 3 Synexa Solutions client sprints',
+        timeline: 'monthly',
+        pillar: 'Synexa Solutions',
+        priority: 'P1',
+        startDate: '2026-12-01',
+        targetDate: '2026-12-31',
+        currentValue: 2,
+        targetValue: 3,
+        unit: 'sprints',
+        notes: 'Focus on quality delivery & documentation',
+        linkedGoalId: '',
+        milestones: [
+          { text: 'Sprint 1 & 2 shipped', done: true },
+          { text: 'Sprint 3 final review', done: false }
+        ],
+        completed: false
+      },
+      {
+        id: 'g-m3',
+        title: 'Finish 2 non-fiction books',
+        timeline: 'monthly',
+        pillar: 'Spirituality & Wellbeing',
+        priority: 'P3',
+        startDate: '2026-12-01',
+        targetDate: '2026-12-31',
+        currentValue: 2,
+        targetValue: 2,
+        unit: 'books',
+        notes: 'Read 15 mins daily before sleep',
+        linkedGoalId: '',
+        milestones: [],
+        completed: true
+      },
+      {
+        id: 'g-3m1',
+        title: 'Reach ₹50,000 cash savings + 2 Fixed Deposits',
+        timeline: '3months',
+        pillar: 'Financial Growth',
+        priority: 'P1',
+        startDate: '2026-12-01',
+        targetDate: '2027-02-28',
+        currentValue: 25000,
+        targetValue: 90000,
+        unit: '₹',
+        notes: 'Feb 2027 Bhishi ends → redirect ₹10,000/mo into FDs',
+        linkedGoalId: 'g-1y1',
+        milestones: [
+          { text: 'Save ₹25,000 cash buffer', done: true },
+          { text: 'Open FD #1 (₹20,000)', done: false },
+          { text: 'Open FD #2 (₹20,000)', done: false }
+        ],
+        completed: false
+      },
+      {
+        id: 'g-3m2',
+        title: 'Publish 12 content pieces for Side Hustles',
+        timeline: '3months',
+        pillar: 'Side Hustles & Content',
+        priority: 'P2',
+        startDate: '2026-12-01',
+        targetDate: '2027-02-28',
+        currentValue: 4,
+        targetValue: 12,
+        unit: 'posts',
+        notes: '1 post/week on LinkedIn & YouTube shorts',
+        linkedGoalId: '',
+        milestones: [
+          { text: '4 December posts live', done: true },
+          { text: '4 January posts', done: false }
+        ],
+        completed: false
+      },
+      {
+        id: 'g-1y1',
+        title: 'Build ₹1,50,000 reserve (₹50k cash + 5×₹20k FDs)',
+        timeline: '1year',
+        pillar: 'Financial Growth',
+        priority: 'P1',
+        startDate: '2026-12-01',
+        targetDate: '2027-06-30',
+        currentValue: 25000,
+        targetValue: 150000,
+        unit: '₹',
+        notes: 'Tracked live in Finance Hub',
+        linkedGoalId: '',
+        milestones: [
+          { text: '₹50,000 cash reserve', done: false },
+          { text: '5 Fixed Deposits × ₹20,000', done: false }
+        ],
+        completed: false
+      },
+      {
+        id: 'g-1y2',
+        title: 'Complete 365 hours of focused skill & Synexa growth',
+        timeline: '1year',
+        pillar: 'Synexa Solutions',
+        priority: 'P1',
+        startDate: '2026-01-01',
+        targetDate: '2026-12-31',
+        currentValue: 310,
+        targetValue: 365,
+        unit: 'hrs',
+        notes: '1 hour minimum per day',
+        linkedGoalId: '',
+        milestones: [],
+        completed: false
+      },
+      {
+        id: 'g-1y3',
+        title: 'Run a 10K under 55 minutes',
+        timeline: '1year',
+        pillar: 'Health & Fitness',
+        priority: 'P2',
+        startDate: '2026-01-01',
+        targetDate: '2026-12-31',
+        currentValue: 1,
+        targetValue: 1,
+        unit: 'race',
+        notes: 'Achieved personal best in Nov 2026',
+        linkedGoalId: '',
+        milestones: [],
+        completed: true
+      }
+    ];
+
+    function safeRead(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeWrite(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch (e) {}
+    }
+
+    let goals = safeRead(STORAGE_KEY, defaultGoals);
+
+    function applyTheme(mode) {
+      const html = document.documentElement;
+      const icon = document.getElementById('theme-icon');
+      if (mode === 'dark') {
+        html.classList.add('dark');
+        if (icon) icon.textContent = 'light_mode';
+      } else {
+        html.classList.remove('dark');
+        if (icon) icon.textContent = 'dark_mode';
+      }
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const next = isDark ? 'light' : 'dark';
+      safeWrite('cadence_theme', next);
+      applyTheme(next);
+    }
+
+    function switchHorizon(horizon) {
+      currentHorizon = horizon;
+      ['daily', 'monthly', '3months', '1year'].forEach(h => {
+        const tab = document.getElementById('tab-' + h);
+        if (h === horizon) {
+          tab.classList.add('bg-light-surface-container-lowest', 'dark:bg-dark-surface-container-lowest', 'text-light-on-surface', 'dark:text-dark-on-surface', 'border', 'border-light-outline-variant/50', 'dark:border-dark-outline-variant/50');
+          tab.classList.remove('text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+        } else {
+          tab.classList.remove('bg-light-surface-container-lowest', 'dark:bg-dark-surface-container-lowest', 'text-light-on-surface', 'dark:text-dark-on-surface', 'border', 'border-light-outline-variant/50', 'dark:border-dark-outline-variant/50');
+          tab.classList.add('text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+        }
+      });
+      document.getElementById('active-horizon-heading').textContent = horizonMeta[horizon].heading;
+      document.getElementById('horizon-subtitle').textContent = horizonMeta[horizon].subtitle;
+      renderGoals();
+    }
+
+    function filterPriority(level, btn) {
+      currentPriority = level;
+      document.querySelectorAll('.priority-filter').forEach(b => {
+        b.classList.remove('bg-light-primary', 'text-light-on-primary', 'dark:bg-dark-primary', 'dark:text-dark-on-primary');
+        b.classList.add('bg-light-surface-container-lowest', 'dark:bg-dark-surface-container-lowest', 'border', 'border-light-outline-variant', 'dark:border-dark-outline-variant', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+      });
+      btn.classList.add('bg-light-primary', 'text-light-on-primary', 'dark:bg-dark-primary', 'dark:text-dark-on-primary');
+      btn.classList.remove('bg-light-surface-container-lowest', 'dark:bg-dark-surface-container-lowest', 'border', 'border-light-outline-variant', 'dark:border-dark-outline-variant', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+      renderGoals();
+    }
+
+    function updateSummaries() {
+      ['daily', 'monthly', '3months', '1year'].forEach(h => {
+        const list = goals.filter(g => g.timeline === h);
+        const done = list.filter(g => g.completed).length;
+        const el = document.getElementById('summary-' + h);
+        if (el) el.textContent = `${done}/${list.length}`;
+      });
+    }
+
+    function toggleGoal(id) {
+      const g = goals.find(item => item.id === id);
+      if (!g) return;
+      g.completed = !g.completed;
+      if (g.completed && g.targetValue === 1) {
+        g.currentValue = 1;
+      } else if (!g.completed && g.targetValue === 1) {
+        g.currentValue = 0;
+      }
+      safeWrite(STORAGE_KEY, goals);
+      renderGoals();
+    }
+
+    function cyclePriority(id) {
+      const g = goals.find(item => item.id === id);
+      if (!g) return;
+      g.priority = priorityOrder[(priorityOrder.indexOf(g.priority) + 1) % priorityOrder.length];
+      safeWrite(STORAGE_KEY, goals);
+      renderGoals();
+    }
+
+    function incrementProgress(id) {
+      const g = goals.find(item => item.id === id);
+      if (!g) return;
+      const step = g.unit === '₹' ? 5000 : 1;
+      g.currentValue = Math.min(g.targetValue, g.currentValue + step);
+      if (g.currentValue >= g.targetValue) g.completed = true;
+      safeWrite(STORAGE_KEY, goals);
+      renderGoals();
+    }
+
+    function toggleMilestone(goalId, idx) {
+      const g = goals.find(item => item.id === goalId);
+      if (!g || !g.milestones[idx]) return;
+      g.milestones[idx].done = !g.milestones[idx].done;
+      safeWrite(STORAGE_KEY, goals);
+      renderGoals();
+    }
+
+    function deleteGoal(id) {
+      goals = goals.filter(g => g.id !== id);
+      safeWrite(STORAGE_KEY, goals);
+      renderGoals();
+    }
+
+    function renderGoals() {
+      updateSummaries();
+      const pillarFilter = document.getElementById('pillar-filter').value;
+      const container = document.getElementById('goals-list');
+      const filtered = goals.filter(g => {
+        if (g.timeline !== currentHorizon) return false;
+        if (currentPriority !== 'all' && g.priority !== currentPriority) return false;
+        if (pillarFilter !== 'all' && g.pillar !== pillarFilter) return false;
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <article class="w-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg text-center">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">No goals match this filter. Tap below to add one.</p>
+          </article>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(g => {
+        const pStyle = priorityStyles[g.priority] || priorityStyles.P1;
+        const pct = g.targetValue > 0 ? Math.min(100, Math.round((g.currentValue / g.targetValue) * 100)) : 0;
+        const parentGoal = g.linkedGoalId ? goals.find(p => p.id === g.linkedGoalId) : null;
+        const cardBg = g.completed
+          ? 'bg-light-surface-container-low dark:bg-dark-surface-container-low'
+          : 'bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest';
+        const titleCls = g.completed
+          ? 'line-through text-light-on-surface-variant dark:text-dark-on-surface-variant'
+          : 'text-light-on-surface dark:text-dark-on-surface';
+
+        const milestonesHtml = (g.milestones && g.milestones.length)
+          ? `<div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+              ${g.milestones.map((m, idx) => `
+                <button type="button" onclick="toggleMilestone('${g.id}', ${idx})" class="flex items-center gap-gutter-xs text-left">
+                  <span class="material-symbols-outlined text-[16px] ${m.done ? 'text-light-primary dark:text-dark-primary' : 'text-light-on-surface-variant dark:text-dark-on-surface-variant'}" aria-hidden="true">${m.done ? 'check_box' : 'check_box_outline_blank'}</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm ${m.done ? 'line-through text-light-on-surface-variant dark:text-dark-on-surface-variant' : 'text-light-on-surface dark:text-dark-on-surface'}">${m.text}</span>
+                </button>
+              `).join('')}
+            </div>`
+          : '';
+
+        return `
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" data-priority="${g.priority}" class="goal-card w-full ${cardBg} border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-start gap-gutter-md">
+              <button type="button" onclick="toggleGoal('${g.id}')" aria-pressed="${g.completed}" aria-label="Complete ${g.title}" class="mt-0.5 w-6 h-6 shrink-0 rounded-full ${g.completed ? 'bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary' : 'border border-light-outline bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-primary'} flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[16px] ${g.completed ? '' : 'hidden'}">check</span>
+              </button>
+
+              <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-gutter-xs flex-wrap">
+                  <div class="flex items-center gap-gutter-xs flex-wrap">
+                    <button type="button" onclick="cyclePriority('${g.id}')" class="priority-pill inline-flex items-center px-gutter-sm py-gutter-xs rounded ${pStyle.classes}">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">${pStyle.label}</span>
+                    </button>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant">${g.pillar}</span>
+                  </div>
+                  <button type="button" onclick="deleteGoal('${g.id}')" aria-label="Delete goal" class="text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary">
+                    <span class="material-symbols-outlined text-[18px]">delete</span>
+                  </button>
+                </div>
+
+                <h3 data-design-text-token="title-md" class="goal-title font-title text-title-md ${titleCls}">${g.title}</h3>
+
+                ${g.targetValue > 1 ? `
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary tabular-nums">${g.unit === '₹' ? '₹' + g.currentValue.toLocaleString('en-IN') : g.currentValue} / ${g.unit === '₹' ? '₹' + g.targetValue.toLocaleString('en-IN') : g.targetValue} ${g.unit === '₹' ? '' : g.unit} (${pct}%)</span>
+                    <button type="button" onclick="incrementProgress('${g.id}')" class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">+${g.unit === '₹' ? '5k' : '1'}</span>
+                    </button>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container dark:bg-dark-surface-container overflow-hidden">
+                    <div class="h-full bg-light-primary dark:bg-dark-primary rounded-full" style="width: ${pct}%"></div>
+                  </div>
+                ` : ''}
+
+                ${g.notes ? `<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">${g.notes}</p>` : ''}
+
+                <div class="flex items-center justify-between gap-gutter-xs flex-wrap">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">${g.startDate} → ${g.targetDate}</span>
+                  ${parentGoal ? `<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary">Supports: ${parentGoal.title.slice(0, 22)}…</span>` : ''}
+                </div>
+
+                ${milestonesHtml}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openGoalSheet() {
+      const parentSelect = document.getElementById('new-goal-parent');
+      const parents = goals.filter(g => g.timeline !== 'daily');
+      parentSelect.innerHTML = '<option value="">None (standalone goal)</option>' +
+        parents.map(p => `<option value="${p.id}">[${p.timeline}] ${p.title}</option>`).join('');
+      document.getElementById('new-goal-horizon').value = currentHorizon;
+      document.getElementById('goal-sheet').classList.remove('hidden');
+    }
+
+    function closeGoalSheet() {
+      document.getElementById('goal-sheet').classList.add('hidden');
+    }
+
+    function addGoal(e) {
+      e.preventDefault();
+      const title = document.getElementById('new-goal-title').value.trim();
+      if (!title) return;
+      const horizon = document.getElementById('new-goal-horizon').value;
+      const priority = document.getElementById('new-goal-priority').value;
+      const pillar = document.getElementById('new-goal-pillar').value;
+      const startDate = document.getElementById('new-goal-start').value;
+      const targetDate = document.getElementById('new-goal-end').value;
+      const currentValue = Number(document.getElementById('new-goal-current').value) || 0;
+      const targetValue = Math.max(1, Number(document.getElementById('new-goal-target').value) || 1);
+      const unit = document.getElementById('new-goal-unit').value.trim() || 'tasks';
+      const linkedGoalId = document.getElementById('new-goal-parent').value;
+      const notes = document.getElementById('new-goal-notes').value.trim();
+
+      goals.unshift({
+        id: 'g-' + Date.now(),
+        title,
+        timeline: horizon,
+        pillar,
+        priority,
+        startDate,
+        targetDate,
+        currentValue,
+        targetValue,
+        unit,
+        notes,
+        linkedGoalId,
+        milestones: [],
+        completed: currentValue >= targetValue
+      });
+
+      safeWrite(STORAGE_KEY, goals);
+      document.getElementById('new-goal-title').value = '';
+      document.getElementById('new-goal-notes').value = '';
+      closeGoalSheet();
+      switchHorizon(horizon);
+    }
+
+    applyTheme(safeRead('cadence_theme', 'light'));
+    renderGoals();
+  </script>
+
+
+</body></html>
