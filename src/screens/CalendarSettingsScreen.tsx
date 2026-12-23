@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useCadence } from '../context/CadenceContext';
 import { ToggleSwitch } from '../components/SharedUI';
+import { PWAInstallButton } from '../components/PWAComponents';
 import { playAlarmPreview } from '../lib/defaults';
 import { ALARM_SOUNDS, LEAD_TIMES } from '../lib/validation';
 
@@ -109,6 +110,16 @@ export function CalendarSettingsScreen() {
             </button>
           </div>
         )}
+
+        <div className="pt-3 border-t border-[#EDF2F6] dark:border-[#2A3136] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <p className="text-sm font-medium">Download as app</p>
+            <p className="text-xs text-[#5C666E] dark:text-[#98A2AB]">
+              Install Cadence on your phone or desktop home screen.
+            </p>
+          </div>
+          <PWAInstallButton showAlwaysInSettings />
+        </div>
       </section>
 
       {/* Calendar Sync Toggles */}

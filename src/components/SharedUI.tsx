@@ -18,6 +18,7 @@ import {
 import { useCadence } from '../context/CadenceContext';
 import { ASSETS } from '../lib/defaults';
 import type { ScreenId } from '../types';
+import { PWAInstallButton } from './PWAComponents';
 
 export function NebulaBackdrop({ className = '' }: { className?: string }) {
   return (
@@ -313,6 +314,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         </nav>
 
         <div className="pt-4 border-t border-[#E5EDF2] dark:border-[#2C3338] space-y-2">
+          <PWAInstallButton variant="sidebar" />
           <button
             type="button"
             onClick={toggleTheme}

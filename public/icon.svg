@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00477D" />
+      <stop offset="100%" stop-color="#006875" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <g fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Calendar body -->
+    <rect x="116" y="144" width="280" height="248" rx="36" />
+    <!-- Top binding pins -->
+    <line x1="196" y1="108" x2="196" y2="164" />
+    <line x1="316" y1="108" x2="316" y2="164" />
+    <!-- Header divider -->
+    <line x1="116" y1="216" x2="396" y2="216" />
+    <!-- Clock badge inside -->
+    <circle cx="256" cy="304" r="56" stroke="#D2F7FF" stroke-width="22" />
+    <polyline points="256,274 256,304 278,316" stroke="#D2F7FF" stroke-width="20" />
+  </g>
+</svg>

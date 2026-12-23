@@ -1,5 +1,6 @@
 import { X } from 'lucide-react';
 import { ErrorBoundary } from './components/ErrorBoundary';
+import { OfflineIndicator } from './components/PWAComponents';
 import { AppShell } from './components/SharedUI';
 import { CadenceProvider, useCadence } from './context/CadenceContext';
 import { AlarmRingingScreen } from './screens/AlarmRingingScreen';
@@ -79,6 +80,7 @@ function CadenceRouter() {
 
   return (
     <>
+      <OfflineIndicator />
       {content}
       <ToastBanner />
     </>

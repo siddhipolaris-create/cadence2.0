@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import { useCadence } from '../context/CadenceContext';
 import { CadenceWordmark, NebulaBackdrop, ToggleSwitch } from '../components/SharedUI';
+import { PWAInstallButton } from '../components/PWAComponents';
 
 export function WelcomeScreen() {
   const {
@@ -37,15 +38,18 @@ export function WelcomeScreen() {
 
       <div className="relative z-10 w-full max-w-2xl mx-auto px-5 sm:px-8 pt-6 pb-10 flex flex-col min-h-screen">
         {/* Top bar */}
-        <header className="flex items-center justify-between mb-10 sm:mb-14">
+        <header className="flex items-center justify-between gap-3 mb-10 sm:mb-14">
           <CadenceWordmark />
-          <button
-            type="button"
-            onClick={mode === 'signed_in' ? () => setActiveScreen('life') : enterLocalPreview}
-            className="text-sm font-medium text-[#42474E] dark:text-[#A1AAB2] hover:text-[#00477D] dark:hover:text-[#A1C9FF] cursor-pointer px-2 py-1"
-          >
-            {mode === 'signed_in' ? 'Open dashboard' : 'Preview locally'}
-          </button>
+          <div className="flex items-center gap-2">
+            <PWAInstallButton variant="compact" />
+            <button
+              type="button"
+              onClick={mode === 'signed_in' ? () => setActiveScreen('life') : enterLocalPreview}
+              className="text-sm font-medium text-[#42474E] dark:text-[#A1AAB2] hover:text-[#00477D] dark:hover:text-[#A1C9FF] cursor-pointer px-2 py-1"
+            >
+              {mode === 'signed_in' ? 'Open dashboard' : 'Preview locally'}
+            </button>
+          </div>
         </header>
 
         {/* Hero Copy */}
